@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>문서진 포트폴리오</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@300;400;600;700&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div id="logo">
+      <a href="#hero"><img src="images/logo.png" alt="문서진 포트폴리오 로고"></a>
+    </div>
+    <div class="hamburger">☰</div>
+    <nav class="gnb">
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Portfolio</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero">
+      <h1>안녕하세요, 그래픽과 웹을 잇는 <br> 문서진 포트폴리오입니다.</h1>
+      <h2>서비스디자인공학을 바탕으로 사용자 경험을 설계합니다.</h2>
+      <a href="#projects" class="btn">작업물 보러가기</a>
+    </section>
+
+    <section id="about" class="bg-white" data-aos="fade-up">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-box">
+          <img src="images/profile.png" alt="프로필 사진">
+          <div class="about-text">
+            <h3>보기 편한 화면을 생각합니다</h3>
+            <p>사용자의 경험을 설계하는 서비스 디자이너 </p>
+            <ul>
+              <li><strong>전공:</strong> 서비스디자인공학</li>
+              <li><strong>자격 및 어학:</strong> TOEIC 950, Google Analytics</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="intro" class="bg-white">
+      <div class="container">
+        <h2>Overview</h2>
+        <div class="cards">
+          <div class="card">
+            <div class="thumb">
+              <img src="images/image3.jpg" alt="About 소개 이미지">
+            </div>
+            <div class="card-body">
+              <h3>About</h3>
+              <p>전공과 자격 사항, 작업 방향을 간단히 정리했습니다.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="thumb">
+              <img src="images/image4.jpg" alt="Works 작업물 이미지">
+            </div>
+            <div class="card-body">
+              <h3>Works</h3>
+              <p>공모전 출품작과 수상작, 개인 작업물을 모았습니다.</p>
+            </div>
+          </div>
+          <div class="card">
+            <div class="thumb">
+              <img src="images/image5.jpg" alt="Contact 연락처 이미지">
+            </div>
+            <div class="card-body">
+              <h3>Contact</h3>
+              <p>이메일 연락처는 페이지 아래쪽에 있습니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" data-aos="fade-up">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skill-list">
+          <li>Photoshop</li>
+          <li>Illustrator</li>
+          <li>Premiere Pro</li>
+          <li>After Effects</li>
+          <li>Figma</li>
+          <li>HTML / CSS</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="bg-white" data-aos="fade-up">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="project-tabs">
+          <button type="button" class="tab-btn active" data-filter="all">전체</button>
+          <button type="button" class="tab-btn" data-filter="contest">공모전 작업</button>
+          <button type="button" class="tab-btn" data-filter="personal">개인 작업</button>
+        </div>
+        <div class="cards">
+          <div class="card" data-category="contest">
+            <div class="thumb">
+              <img src="images/work1.jpg" alt="성신여대 혼놀 마스터 카드뉴스 공모전 출품작">
+            </div>
+            <div class="card-body">
+              <h3>성신여대 혼놀 마스터 카드뉴스 공모전</h3>
+              <p>성신여대 카드뉴스 공모전에 수상한 작품입니다.</p>
+            </div>
+          </div>
+          <div class="card" data-category="contest">
+            <div class="thumb">
+              <img src="images/work2.jpg" alt="성신여대 생활문화산업대학 차문화 공모전 수상작">
+            </div>
+            <div class="card-body">
+              <h3>성신여대 생활문화산업대학 차문화 공모전</h3>
+              <p>성신여대 생활문화산업대학 공모전에 수상한 작품입니다.</p>
+            </div>
+          </div>
+          <div class="card" data-category="personal">
+            <div class="thumb">
+              <img src="images/work3.jpg" alt="캐릭터 디자인 개인 작업 이모티콘">
+            </div>
+            <div class="card-body">
+              <h3>캐릭터 디자인, 개인 작업</h3>
+              <p>캐릭터 푸딩의 하루를 담은 이모티콘을 만들었습니다.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>이메일: j9352322@naver.com</p>
+      <p>이메일: 20242551@sungshin.ac.kr</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>성신여자대학교 서비스디자인공학과 | 2026-2 웹프로그래밍 기말과제</p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
